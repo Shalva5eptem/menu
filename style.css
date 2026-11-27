@@ -1,0 +1,212 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #fffaf3;
+  color: #2e2925;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1120px, 100% - 2rem);
+  margin: 0 auto;
+}
+
+.site-header {
+  padding: 1rem 0;
+  background: #fffaf3;
+}
+.site-header .header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+.site-header .logo {
+  color: #2e2925;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  text-decoration: none;
+}
+.site-header nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+.site-header nav a {
+  color: #2e2925;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+.site-header nav a:hover {
+  color: #d96f4a;
+}
+.site-header .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.4rem;
+  border: 0;
+  border-radius: 999px;
+  background-color: #d96f4a;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  transition: filter 180ms ease, transform 180ms ease;
+}
+.site-header .button:hover {
+  filter: brightness(0.9);
+  transform: translateY(-2px);
+}
+
+.hero {
+  padding: clamp(3.5rem, 8vw, 6.5rem) 0;
+  background: #f3e8db;
+}
+.hero .hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4.5rem);
+}
+.hero .eyebrow {
+  margin-bottom: 0.75rem;
+  color: #d96f4a;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.hero h1 {
+  max-width: 12ch;
+  font-size: clamp(2.6rem, 5vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.06em;
+}
+.hero .hero-description {
+  max-width: 48ch;
+  margin: 1.25rem 0 1.75rem;
+  color: #756c64;
+  font-size: 1.1rem;
+}
+.hero .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.4rem;
+  border: 0;
+  border-radius: 999px;
+  background-color: #d96f4a;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  transition: filter 180ms ease, transform 180ms ease;
+}
+.hero .button:hover {
+  filter: brightness(0.9);
+  transform: translateY(-2px);
+}
+.hero .hero-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4/3;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.menu-section {
+  padding: clamp(3.5rem, 7vw, 5.5rem) 0;
+}
+.menu-section .section-heading {
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+.menu-section .section-heading .eyebrow {
+  color: #d96f4a;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.menu-section .section-heading h2 {
+  margin: 0.35rem 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+.menu-section .section-heading > p:last-child {
+  color: #756c64;
+}
+.menu-section .menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+.menu-section .menu-card {
+  overflow: hidden;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(46, 41, 37, 0.08);
+  transition: box-shadow 180ms ease, transform 180ms ease;
+}
+.menu-section .menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 32px rgba(46, 41, 37, 0.14);
+}
+.menu-section .menu-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+}
+.menu-section .menu-card .card-content {
+  padding: 1.25rem;
+}
+.menu-section .menu-card .card-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.4rem;
+}
+.menu-section .menu-card h3 {
+  font-size: 1.3rem;
+}
+.menu-section .menu-card .price {
+  color: #d96f4a;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.menu-section .menu-card .card-content > p {
+  color: #756c64;
+}
+
+.site-footer {
+  padding: 1.5rem 0;
+  background: #2e2925;
+  color: #fffaf3;
+}
+.site-footer .footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.site-footer .logo {
+  color: inherit;
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+.site-footer p {
+  color: rgba(255, 250, 243, 0.75);
+  font-size: 0.9rem;
+}
